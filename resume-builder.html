@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder - ResumeCraft</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/" class="logo">ResumeCraft</a>
+            <ul class="nav-links">
+                <li><a href="resume-builder.html">Resume Builder</a></li>
+                <li><a href="resume-enhancer.html">Resume Enhancer</a></li>
+                <li><a href="templates.html">Templates</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn-login">Login</a>
+                <a href="signup.html" class="btn-signup">Sign Up</a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="resume-builder">
+            <div class="builder-steps">
+                <div class="step active">
+                    <h3>1. Personal Info</h3>
+                    <form>
+                        <input type="text" placeholder="Full Name">
+                        <input type="email" placeholder="Email">
+                        <input type="tel" placeholder="Phone Number">
+                        <input type="text" placeholder="LinkedIn Profile (Optional)">
+                    </form>
+                </div>
+
+                <div class="step">
+                    <h3>2. Summary</h3>
+                    <textarea placeholder="Write a brief professional summary..."></textarea>
+                </div>
+
+                <div class="step">
+                    <h3>3. Experience</h3>
+                    <form>
+                        <input type="text" placeholder="Job Title">
+                        <input type="text" placeholder="Company">
+                        <input type="text" placeholder="Location">
+                        <div class="date-range">
+                            <input type="text" placeholder="Start Date">
+                            <input type="text" placeholder="End Date">
+                        </div>
+                        <textarea placeholder="Describe your responsibilities and achievements..."></textarea>
+                    </form>
+                </div>
+
+                <div class="step">
+                    <h3>4. Education</h3>
+                     <form>
+                        <input type="text" placeholder="Degree">
+                        <input type="text" placeholder="School/University">
+                        <input type="text" placeholder="Location">
+                        <input type="text" placeholder="Graduation Year">
+                    </form>
+                </div>
+
+                 <div class="step">
+                    <h3>5. Skills</h3>
+                    <input type="text" placeholder="Enter your skills (e.g., Python, Project Management)">
+                </div>
+            </div>
+
+            <div class="resume-preview">
+                <div class="preview-container">
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <a href="/" class="logo">ResumeCraft</a>
+                <p>Build. Enhance. Impress.</p>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-social">
+            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
